@@ -21,15 +21,15 @@
         android:layout_marginStart="20dp"
         android:layout_marginEnd="20dp">
 
-        <Button
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_play"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Play Game"
             android:textColor="#FFFFFF"
             android:textSize="18sp"
-            android:backgroundTint="#7B4FBB"
-            android:cornerRadius="32dp"
+            app:backgroundTint="#7B4FBB"
+            app:cornerRadius="32dp"
             android:onClick="onClickPlay"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
@@ -44,15 +44,15 @@
         android:layout_marginStart="20dp"
         android:layout_marginEnd="20dp">
 
-        <Button
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_leader"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Leaderboard"
             android:textColor="#FFFFFF"
             android:textSize="18sp"
-            android:backgroundTint="#7B4FBB"
-            android:cornerRadius="32dp"
+            app:backgroundTint="#7B4FBB"
+            app:cornerRadius="32dp"
             android:onClick="onClickLeaderboard"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
