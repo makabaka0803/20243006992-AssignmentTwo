@@ -19,7 +19,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public void onClickLeaderboard(View view) {
-        Intent intent = new Intent(MainActivity.this, ScoreActivity.class);
+        Intent intent = new Intent(MainActivity.this, PlayerActivity.class);
         startActivity(intent);
     }
 }
